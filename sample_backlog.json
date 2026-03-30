@@ -1,0 +1,50 @@
+[
+  {
+    "id": "US-001",
+    "title": "Enable single sign-on (SSO) for enterprise customers",
+    "description": "As an enterprise admin, I want SSO so that my team can log in with company credentials.",
+    "type": "Feature"
+  },
+  {
+    "id": "US-002",
+    "title": "Add bulk order upload via CSV",
+    "description": "As a B2B buyer, I want to upload a CSV of SKUs and quantities to place large orders quickly.",
+    "type": "Feature"
+  },
+  {
+    "id": "US-003",
+    "title": "Fix checkout crash on Android 12 devices",
+    "description": "App crashes during payment confirmation step on Android 12. Affects ~15% of Android users.",
+    "type": "Bug"
+  },
+  {
+    "id": "US-004",
+    "title": "Product recommendation engine on homepage",
+    "description": "As a shopper, I want personalized product recommendations so I discover relevant items faster.",
+    "type": "Feature"
+  },
+  {
+    "id": "US-005",
+    "title": "Real-time order tracking on mobile",
+    "description": "As a customer, I want live delivery tracking in the app so I know when my order will arrive.",
+    "type": "Feature"
+  },
+  {
+    "id": "US-006",
+    "title": "Refactor legacy payment gateway integration",
+    "description": "Current payment integration uses deprecated APIs. Needs modernization to prevent future failures.",
+    "type": "Technical Debt"
+  },
+  {
+    "id": "US-007",
+    "title": "Add Arabic language support",
+    "description": "Localize the app and web portal for Arabic-speaking users in the Middle East market.",
+    "type": "Feature"
+  },
+  {
+    "id": "US-008",
+    "title": "Admin dashboard: export orders to Excel",
+    "description": "As an operations manager, I want to export order data to Excel for reporting.",
+    "type": "Feature"
+  }
+]
